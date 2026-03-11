@@ -1,0 +1,28 @@
+{
+  "name": "feishu-docs-export-tool",
+  "version": "1.0.0",
+  "description": "Batch export Feishu documents from a folder to local files.",
+  "main": "main.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "document",
+    "export",
+    "download"
+  ],
+  "scripts": {
+    "start": "dotenv -e .env -- node main.js",
+    "list": "dotenv -e .env -- node main.js --list-only",
+    "download": "dotenv -e .env -- node main.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "^1.13.3",
+    "dotenv": "^17.3.1",
+    "dotenv-cli": "^8.0.0"
+  }
+}
